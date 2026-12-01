@@ -1,9 +1,4 @@
 ### Olá! Me chamo Giovani Sales e eu sou desenvolvedor Full stack. 👋
-
-<div align="center">
-  <a href="https://github.com/ggsales">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ggsales&layout=compact&langs_count=7&theme=dark"/>
-</div>
   
   <div style="display: inline_block">
     <h3>Conhecimentos nas seguintes linguagens/ bibliotecas/ frameworks:</h3>
